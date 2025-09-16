@@ -1,4 +1,4 @@
-# VMambaCC: Visual Mamba for Crowd Counting
+# Linear Cross-Attention Guided Feature Pyramid Networks for Crowd Counting
 
 ## Introduction
 
@@ -80,8 +80,8 @@ Sample detection/estimation result:
 If you find this repository useful, please cite:
 
 ```
-@article{vmambacc,
-  title={VMambaCC: Visual Mamba for Crowd Counting},
+@article{LCA,
+  title={Linear Cross-Attention Guided Feature Pyramid Networks for Crowd Counting},
   author={},
   journal={},
   year={}
