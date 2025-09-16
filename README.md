@@ -66,9 +66,9 @@ Markdown table comparing Parameters and FLOPs under different input sizes.
 | Metric      | Method         | 256×16×16 | 512×16×16 | 1024×16×16 |
 |-------------|----------------|-----------|-----------|------------|
 | Parameters  | Transformer    | 262.40 K  | 1.05 M    | 4.20 M     |
-| Parameters  | Improved LCAM  | 11.02 K   | 38.42 K   | 142.35 K   |
+| Parameters  | LCAM  | 11.02 K   | 38.42 K   | 142.35 K   |
 | FLOPs       | Transformer    | 134.22 M  | 536.87 M  | 2.15 G     |
-| FLOPs       | Improved LCAM  | 1.86 M    | 3.74 M    | 7.61 M     |
+| FLOPs       | LCAM  | 1.86 M    | 3.74 M    | 7.61 M     |
 
 ## Qualitative Results
 
