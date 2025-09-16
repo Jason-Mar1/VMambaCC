@@ -88,5 +88,4 @@ If you find this repository useful, please cite:
 }
 ```
 
-## License
-Add your license information here.
+
