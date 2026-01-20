@@ -1,4 +1,4 @@
-# Linear Cross-Attention Guided Feature Pyramid Networks for Crowd Counting
+# Linear Cross-Attention Guided Feature Pyramid Networks for Crowd Counting (ICASSP26)
 
 ## Introduction
 
@@ -80,11 +80,11 @@ Sample detection/estimation result:
 If you find this repository useful, please cite:
 
 ```
-@article{LCA,
+@article{LCA-ma,
   title={Linear Cross-Attention Guided Feature Pyramid Networks for Crowd Counting},
-  author={},
-  journal={},
-  year={}
+  author={Ma, Hao-Yuan and Zhang, Li and Shi, Shuai},
+  journal={IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year={2026}
 }
 ```
 
